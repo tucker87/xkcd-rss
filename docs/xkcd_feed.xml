@@ -53272,5 +53272,21 @@
          <guid isPermaLink="true">https://xkcd.com/3330/</guid>
          <pubDate>Fri, 27 Nov 2026 00:55:30 GMT</pubDate>
       </item>
+      <item>
+  <title>Home Advice</title>
+         <link>https://xkcd.com/3331/</link>
+         <description>
+         <![CDATA[
+            <div>
+               <p>[<a href="https://xkcd.com/3331/">#3331</a>] 'Hi, I can recommend the sprinkler model I used when I had that same problem with a wooden crate in my basement.'</p>
+               <a href="https://imgs.xkcd.com/comics/home_advice.png">
+                  <img src="https://imgs.xkcd.com/comics/home_advice.png" alt="'Hi, I can recommend the sprinkler model I used when I had that same problem with a wooden crate in my basement.'" style="height: auto" />
+               </a>
+            </div>
+         ]]>
+         </description>
+         <guid isPermaLink="true">https://xkcd.com/3331/</guid>
+         <pubDate>Mon, 30 Nov 2026 00:55:31 GMT</pubDate>
+      </item>
    </channel>
 </rss>
