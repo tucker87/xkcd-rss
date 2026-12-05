@@ -43438,5 +43438,18 @@
     "img": "https://imgs.xkcd.com/comics/dark_water.png",
     "title": "Dark Water",
     "day": "2"
+  },
+  {
+    "month": "12",
+    "num": 3333,
+    "link": "",
+    "year": "2026",
+    "news": "",
+    "safe_title": "Canal Construction",
+    "transcript": "",
+    "alt": "It was put back in place fairly quickly after the canal was constructed, but after a few incidents over the years, there are now signs warning passengers transiting the canal not to grab the North America side and yank firmly.",
+    "img": "https://imgs.xkcd.com/comics/canal_construction.png",
+    "title": "Canal Construction",
+    "day": "4"
   }
 ]
