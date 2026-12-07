@@ -53320,5 +53320,21 @@
          <guid isPermaLink="true">https://xkcd.com/3333/</guid>
          <pubDate>Fri, 04 Dec 2026 00:55:33 GMT</pubDate>
       </item>
+      <item>
+  <title>Metacleaner</title>
+         <link>https://xkcd.com/3334/</link>
+         <description>
+         <![CDATA[
+            <div>
+               <p>[<a href="https://xkcd.com/3334/">#3334</a>] UPDATE: I'm reading the metacleaner's maintenance manual and I've learned something very upsetting.</p>
+               <a href="https://imgs.xkcd.com/comics/metacleaner.png">
+                  <img src="https://imgs.xkcd.com/comics/metacleaner.png" alt="UPDATE: I'm reading the metacleaner's maintenance manual and I've learned something very upsetting." style="height: auto" />
+               </a>
+            </div>
+         ]]>
+         </description>
+         <guid isPermaLink="true">https://xkcd.com/3334/</guid>
+         <pubDate>Mon, 07 Dec 2026 00:55:34 GMT</pubDate>
+      </item>
    </channel>
 </rss>
