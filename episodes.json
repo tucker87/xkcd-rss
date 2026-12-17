@@ -43503,5 +43503,21 @@
     "img": "https://imgs.xkcd.com/comics/helicopter_tree_trimming.png",
     "title": "Helicopter Tree Trimming",
     "day": "14"
+  },
+  {
+    "month": "12",
+    "num": 3338,
+    "link": "",
+    "year": "2026",
+    "news": "",
+    "safe_title": "Internet Friends",
+    "transcript": "",
+    "alt": "Hello, internet friends.",
+    "img": "https://imgs.xkcd.com/comics/internet_friends.png",
+    "title": "Internet Friends",
+    "extra_parts": {
+      "social_preview": "https://imgs.xkcd.com/internet_friends_crop.png"
+    },
+    "day": "16"
   }
 ]

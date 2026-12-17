@@ -53384,5 +53384,21 @@
          <guid isPermaLink="true">https://xkcd.com/3337/</guid>
          <pubDate>Mon, 14 Dec 2026 00:55:37 GMT</pubDate>
       </item>
+      <item>
+  <title>Internet Friends</title>
+         <link>https://xkcd.com/3338/</link>
+         <description>
+         <![CDATA[
+            <div>
+               <p>[<a href="https://xkcd.com/3338/">#3338</a>] Hello, internet friends.</p>
+               <a href="https://imgs.xkcd.com/comics/internet_friends.png">
+                  <img src="https://imgs.xkcd.com/comics/internet_friends.png" alt="Hello, internet friends." style="height: auto" />
+               </a>
+            </div>
+         ]]>
+         </description>
+         <guid isPermaLink="true">https://xkcd.com/3338/</guid>
+         <pubDate>Wed, 16 Dec 2026 00:55:38 GMT</pubDate>
+      </item>
    </channel>
 </rss>
