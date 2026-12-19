@@ -53400,5 +53400,21 @@
          <guid isPermaLink="true">https://xkcd.com/3338/</guid>
          <pubDate>Wed, 16 Dec 2026 00:55:38 GMT</pubDate>
       </item>
+      <item>
+  <title>Monthly</title>
+         <link>https://xkcd.com/3339/</link>
+         <description>
+         <![CDATA[
+            <div>
+               <p>[<a href="https://xkcd.com/3339/">#3339</a>] I don't see why they say to do a test restore from backup so often. A lot of the time it doesn't work and we lose everything!</p>
+               <a href="https://imgs.xkcd.com/comics/monthly.png">
+                  <img src="https://imgs.xkcd.com/comics/monthly.png" alt="I don't see why they say to do a test restore from backup so often. A lot of the time it doesn't work and we lose everything!" style="height: auto" />
+               </a>
+            </div>
+         ]]>
+         </description>
+         <guid isPermaLink="true">https://xkcd.com/3339/</guid>
+         <pubDate>Fri, 18 Dec 2026 00:55:39 GMT</pubDate>
+      </item>
    </channel>
 </rss>

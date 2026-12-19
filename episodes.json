@@ -43519,5 +43519,18 @@
       "social_preview": "https://imgs.xkcd.com/internet_friends_crop.png"
     },
     "day": "16"
+  },
+  {
+    "month": "12",
+    "num": 3339,
+    "link": "",
+    "year": "2026",
+    "news": "",
+    "safe_title": "Monthly",
+    "transcript": "",
+    "alt": "I don't see why they say to do a test restore from backup so often. A lot of the time it doesn't work and we lose everything!",
+    "img": "https://imgs.xkcd.com/comics/monthly.png",
+    "title": "Monthly",
+    "day": "18"
   }
 ]
