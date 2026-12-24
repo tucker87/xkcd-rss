@@ -53432,5 +53432,21 @@
          <guid isPermaLink="true">https://xkcd.com/3340/</guid>
          <pubDate>Mon, 21 Dec 2026 00:55:40 GMT</pubDate>
       </item>
+      <item>
+  <title>Observatory</title>
+         <link>https://xkcd.com/3341/</link>
+         <description>
+         <![CDATA[
+            <div>
+               <p>[<a href="https://xkcd.com/3341/">#3341</a>] And we keep having to swivel the telescope to avoid the sun. I'm gonna try to switch to the shift with lots of little stars instead of one big one.</p>
+               <a href="https://imgs.xkcd.com/comics/observatory.png">
+                  <img src="https://imgs.xkcd.com/comics/observatory.png" alt="And we keep having to swivel the telescope to avoid the sun. I'm gonna try to switch to the shift with lots of little stars instead of one big one." style="height: auto" />
+               </a>
+            </div>
+         ]]>
+         </description>
+         <guid isPermaLink="true">https://xkcd.com/3341/</guid>
+         <pubDate>Wed, 23 Dec 2026 00:55:41 GMT</pubDate>
+      </item>
    </channel>
 </rss>
