@@ -53448,5 +53448,21 @@
          <guid isPermaLink="true">https://xkcd.com/3341/</guid>
          <pubDate>Wed, 23 Dec 2026 00:55:41 GMT</pubDate>
       </item>
+      <item>
+  <title>Triple Slit Experiment</title>
+         <link>https://xkcd.com/3342/</link>
+         <description>
+         <![CDATA[
+            <div>
+               <p>[<a href="https://xkcd.com/3342/">#3342</a>] Finally, we can add a third slit to all our tiny experiments and stop having to worry about the stupid wavefunction.</p>
+               <a href="https://imgs.xkcd.com/comics/triple_slit_experiment.png">
+                  <img src="https://imgs.xkcd.com/comics/triple_slit_experiment.png" alt="Finally, we can add a third slit to all our tiny experiments and stop having to worry about the stupid wavefunction." style="height: auto" />
+               </a>
+            </div>
+         ]]>
+         </description>
+         <guid isPermaLink="true">https://xkcd.com/3342/</guid>
+         <pubDate>Fri, 25 Dec 2026 00:55:42 GMT</pubDate>
+      </item>
    </channel>
 </rss>
