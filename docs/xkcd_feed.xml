@@ -53464,5 +53464,21 @@
          <guid isPermaLink="true">https://xkcd.com/3342/</guid>
          <pubDate>Fri, 25 Dec 2026 00:55:42 GMT</pubDate>
       </item>
+      <item>
+  <title>Leap Seconds</title>
+         <link>https://xkcd.com/3343/</link>
+         <description>
+         <![CDATA[
+            <div>
+               <p>[<a href="https://xkcd.com/3343/">#3343</a>] Authorities are planning to mitigate the damage by adding extra leap days; after February 394th, 2028, we'll be back on schedule.</p>
+               <a href="https://imgs.xkcd.com/comics/leap_seconds.png">
+                  <img src="https://imgs.xkcd.com/comics/leap_seconds.png" alt="Authorities are planning to mitigate the damage by adding extra leap days; after February 394th, 2028, we'll be back on schedule." style="height: auto" />
+               </a>
+            </div>
+         ]]>
+         </description>
+         <guid isPermaLink="true">https://xkcd.com/3343/</guid>
+         <pubDate>Mon, 28 Dec 2026 00:55:43 GMT</pubDate>
+      </item>
    </channel>
 </rss>
