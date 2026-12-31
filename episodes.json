@@ -43584,5 +43584,18 @@
     "img": "https://imgs.xkcd.com/comics/leap_seconds.png",
     "title": "Leap Seconds",
     "day": "28"
+  },
+  {
+    "month": "12",
+    "num": 3344,
+    "link": "",
+    "year": "2026",
+    "news": "",
+    "safe_title": "Full Control",
+    "transcript": "",
+    "alt": "Unfortunately, the correlation was exactly zero; the field of statistics is grappling with the news that the null hypothesis is correct after all.",
+    "img": "https://imgs.xkcd.com/comics/full_control.png",
+    "title": "Full Control",
+    "day": "30"
   }
 ]

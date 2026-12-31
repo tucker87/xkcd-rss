@@ -53480,5 +53480,21 @@
          <guid isPermaLink="true">https://xkcd.com/3343/</guid>
          <pubDate>Mon, 28 Dec 2026 00:55:43 GMT</pubDate>
       </item>
+      <item>
+  <title>Full Control</title>
+         <link>https://xkcd.com/3344/</link>
+         <description>
+         <![CDATA[
+            <div>
+               <p>[<a href="https://xkcd.com/3344/">#3344</a>] Unfortunately, the correlation was exactly zero; the field of statistics is grappling with the news that the null hypothesis is correct after all.</p>
+               <a href="https://imgs.xkcd.com/comics/full_control.png">
+                  <img src="https://imgs.xkcd.com/comics/full_control.png" alt="Unfortunately, the correlation was exactly zero; the field of statistics is grappling with the news that the null hypothesis is correct after all." style="height: auto" />
+               </a>
+            </div>
+         ]]>
+         </description>
+         <guid isPermaLink="true">https://xkcd.com/3344/</guid>
+         <pubDate>Wed, 30 Dec 2026 00:55:44 GMT</pubDate>
+      </item>
    </channel>
 </rss>
